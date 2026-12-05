@@ -1,7 +1,9 @@
 .ipynb_checkpoints/
+.venv/
 __pycache__/
 *.pyc
 *.pt
+!weights/model.pt
 *.tmp
 data/
 runs/
